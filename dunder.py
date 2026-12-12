@@ -1,0 +1,1 @@
+print(__name__) #it is main file(it does need any other file to run(modulefile))
