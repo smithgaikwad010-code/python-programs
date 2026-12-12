@@ -1,0 +1,54 @@
+// Online C compiler to run C program online
+#include <stdio.h>
+
+int main() {
+     int side;
+     float wid ,len,area,radius;
+     float t=0.5,base,height;
+     float pi=3.14;
+     int ch,ct;
+     
+     do{
+         printf("\n1- AREA OF CIRCLE \n2 -AREA OF TRIANGLE \n3 - AREA OF RECTANGLE \n4 -AREA OF SQUARE ");
+         printf("\n Enter your choice=");
+         scanf("%d",&ch);
+         
+         switch(ch)
+         {
+             case 1:
+             printf("ENTER RADIUS FOR AREA OF CIRCLE=");
+             scanf("%f",&radius);
+             area=pi* radius * radius;
+             printf("AREA of CIRCLE =%f",area);
+             break;
+             
+              case 2:
+             printf("ENTER BASE AND HEIGHT FOR AREA OF TRIANGLE=");
+             scanf("%f%f",&base,&height);
+             area= t*base*height;
+             printf("AREA of TRIANGLE = %f",area);
+             break;
+             
+              case 3:
+             printf("ENTER LENGTH AND WIDTH FOR AREA FOR REACTANGLE=");
+             scanf("%f%f",&len,&wid);
+             area=len*wid;
+             printf("AREA of REACTANGLE = %f",area);
+             break;
+             
+              case 4:
+             printf("ENTER SIDE FOR AREA OF SQUARE=");
+             scanf("%d",&side);
+             area=side * side;
+             printf("AREA of SQUARE = %d",area);
+             break;
+         }
+         
+         
+     }
+     while(0);
+         
+     
+
+    return 0;
+}

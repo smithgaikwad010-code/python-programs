@@ -1,0 +1,17 @@
+
+#include <stdio.h>
+
+int main() {
+    int a=1,n;
+    
+printf("ENTER THE NUMBER:");
+scanf("%d",&n);
+ do{
+     printf("%d * %d = %d\n" ,n,a,(n*a));
+     a++;
+     
+ }while(a<=10);
+    
+
+    return 0;
+}
