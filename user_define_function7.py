@@ -17,7 +17,6 @@ def main():
     print("ADDITION IS : ",ans)
     ans = subtraction(value1,value2)
     print("SUBTRACTION IS :",ans)
-
- 
+    
 if __name__=="__main__":
     main()
